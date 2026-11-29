@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T00:41:13Z",
+  "run_time": "2026-11-29T08:48:25Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 13,
-  "open": 11212,
-  "new_today": 96,
-  "removed_today": 216,
+  "days_with_success": 14,
+  "open": 11170,
+  "new_today": 4,
+  "removed_today": 48,
   "sources": [
     {
       "name": "affirm",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 161
+      "count": 162
     },
     {
       "name": "chime",
@@ -29,12 +29,12 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 266
+      "count": 262
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 298
+      "count": 297
     },
     {
       "name": "betterment",
@@ -44,7 +44,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 256
+      "count": 257
     },
     {
       "name": "stripe",
@@ -79,7 +79,7 @@
     {
       "name": "mastercard",
       "ok": true,
-      "count": 659
+      "count": 649
     },
     {
       "name": "capitalone",
@@ -94,27 +94,27 @@
     {
       "name": "statestreet",
       "ok": true,
-      "count": 1140
+      "count": 1123
     },
     {
       "name": "morganstanley",
       "ok": true,
-      "count": 1094
+      "count": 1096
     },
     {
       "name": "ameriprise",
       "ok": true,
-      "count": 198
+      "count": 191
     },
     {
       "name": "bankofamerica",
       "ok": true,
-      "count": 1976
+      "count": 1974
     },
     {
       "name": "blackrock",
       "ok": true,
-      "count": 283
+      "count": 278
     }
   ]
 }

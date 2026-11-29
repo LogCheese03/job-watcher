@@ -1,0 +1,137 @@
+{
+  "run_time": "2026-11-29T08:48:25Z",
+  "results": [
+    {
+      "name": "affirm",
+      "ok": true,
+      "count": 218,
+      "error": ""
+    },
+    {
+      "name": "robinhood",
+      "ok": true,
+      "count": 162,
+      "error": ""
+    },
+    {
+      "name": "chime",
+      "ok": true,
+      "count": 76,
+      "error": ""
+    },
+    {
+      "name": "sofi",
+      "ok": true,
+      "count": 57,
+      "error": ""
+    },
+    {
+      "name": "brex",
+      "ok": true,
+      "count": 262,
+      "error": ""
+    },
+    {
+      "name": "toast",
+      "ok": true,
+      "count": 297,
+      "error": ""
+    },
+    {
+      "name": "betterment",
+      "ok": true,
+      "count": 22,
+      "error": ""
+    },
+    {
+      "name": "coinbase",
+      "ok": true,
+      "count": 257,
+      "error": ""
+    },
+    {
+      "name": "stripe",
+      "ok": true,
+      "count": 771,
+      "error": ""
+    },
+    {
+      "name": "adyen",
+      "ok": true,
+      "count": 233,
+      "error": ""
+    },
+    {
+      "name": "plaid",
+      "ok": true,
+      "count": 144,
+      "error": ""
+    },
+    {
+      "name": "wealthfront",
+      "ok": true,
+      "count": 19,
+      "error": ""
+    },
+    {
+      "name": "ramp",
+      "ok": true,
+      "count": 183,
+      "error": ""
+    },
+    {
+      "name": "visa",
+      "ok": true,
+      "count": 941,
+      "error": ""
+    },
+    {
+      "name": "mastercard",
+      "ok": true,
+      "count": 649,
+      "error": ""
+    },
+    {
+      "name": "capitalone",
+      "ok": true,
+      "count": 2053,
+      "error": ""
+    },
+    {
+      "name": "fidelity",
+      "ok": true,
+      "count": 164,
+      "error": ""
+    },
+    {
+      "name": "statestreet",
+      "ok": true,
+      "count": 1123,
+      "error": ""
+    },
+    {
+      "name": "morganstanley",
+      "ok": true,
+      "count": 1096,
+      "error": ""
+    },
+    {
+      "name": "ameriprise",
+      "ok": true,
+      "count": 191,
+      "error": ""
+    },
+    {
+      "name": "bankofamerica",
+      "ok": true,
+      "count": 1974,
+      "error": ""
+    },
+    {
+      "name": "blackrock",
+      "ok": true,
+      "count": 278,
+      "error": ""
+    }
+  ]
+}
