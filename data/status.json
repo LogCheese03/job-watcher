@@ -1,25 +1,25 @@
 {
-  "run_time": "2026-12-01T02:25:55Z",
+  "run_time": "2026-12-02T04:44:03Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 16,
-  "open": 10704,
-  "new_today": 248,
-  "removed_today": 433,
+  "days_with_success": 17,
+  "open": 10725,
+  "new_today": 68,
+  "removed_today": 57,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 216
+      "count": 217
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 163
+      "count": 178
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 78
+      "count": 79
     },
     {
       "name": "sofi",
@@ -34,27 +34,27 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 289
+      "count": 282
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 253
+      "count": 260
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 769
+      "count": 765
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 233
+      "count": 242
     },
     {
       "name": "plaid",
@@ -73,48 +73,48 @@
     },
     {
       "name": "visa",
-      "ok": true,
-      "count": 926
+      "ok": false,
+      "count": 0
     },
     {
       "name": "mastercard",
-      "ok": true,
-      "count": 512
+      "ok": false,
+      "count": 0
     },
     {
       "name": "capitalone",
-      "ok": true,
-      "count": 2020
+      "ok": false,
+      "count": 0
     },
     {
       "name": "fidelity",
-      "ok": true,
-      "count": 161
+      "ok": false,
+      "count": 0
     },
     {
       "name": "statestreet",
-      "ok": true,
-      "count": 913
+      "ok": false,
+      "count": 0
     },
     {
       "name": "morganstanley",
-      "ok": true,
-      "count": 1081
+      "ok": false,
+      "count": 0
     },
     {
       "name": "ameriprise",
-      "ok": true,
-      "count": 183
+      "ok": false,
+      "count": 0
     },
     {
       "name": "bankofamerica",
-      "ok": true,
-      "count": 1979
+      "ok": false,
+      "count": 0
     },
     {
       "name": "blackrock",
-      "ok": true,
-      "count": 232
+      "ok": false,
+      "count": 0
     }
   ]
 }
