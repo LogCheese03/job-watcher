@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T08:52:31Z",
+  "run_time": "2026-12-07T09:51:58Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 21,
-  "open": 10738,
-  "new_today": 168,
-  "removed_today": 176,
+  "days_with_success": 22,
+  "open": 10723,
+  "new_today": 23,
+  "removed_today": 39,
   "sources": [
     {
       "name": "affirm",
@@ -29,12 +29,12 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 260
+      "count": 258
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 294
+      "count": 290
     },
     {
       "name": "betterment",
@@ -49,12 +49,12 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 750
+      "count": 752
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 247
+      "count": 244
     },
     {
       "name": "plaid",
@@ -84,12 +84,12 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2039
+      "count": 2034
     },
     {
       "name": "fidelity",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 158
     },
     {
       "name": "statestreet",
