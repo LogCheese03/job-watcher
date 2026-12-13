@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T00:39:04Z",
+  "run_time": "2026-12-13T04:36:34Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 27,
-  "open": 10739,
-  "new_today": 94,
-  "removed_today": 102,
+  "days_with_success": 28,
+  "open": 10731,
+  "new_today": 3,
+  "removed_today": 11,
   "sources": [
     {
       "name": "affirm",
@@ -34,7 +34,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 270
+      "count": 268
     },
     {
       "name": "betterment",
@@ -44,22 +44,22 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 244
+      "count": 245
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 733
+      "count": 732
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 240
+      "count": 239
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 141
+      "count": 139
     },
     {
       "name": "wealthfront",
@@ -84,7 +84,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2080
+      "count": 2077
     },
     {
       "name": "fidelity",
