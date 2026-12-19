@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-18T06:36:56Z",
+  "run_time": "2026-12-19T06:14:09Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 33,
-  "open": 10722,
-  "new_today": 81,
-  "removed_today": 127,
+  "days_with_success": 34,
+  "open": 10687,
+  "new_today": 102,
+  "removed_today": 153,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 215
+      "count": 219
     },
     {
       "name": "robinhood",
@@ -19,7 +19,7 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 76
     },
     {
       "name": "sofi",
@@ -29,7 +29,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 274
+      "count": 283
     },
     {
       "name": "toast",
@@ -39,12 +39,12 @@
     {
       "name": "betterment",
       "ok": true,
-      "count": 19
+      "count": 17
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 223
+      "count": 221
     },
     {
       "name": "stripe",
@@ -54,22 +54,22 @@
     {
       "name": "adyen",
       "ok": true,
-      "count": 220
+      "count": 206
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 133
+      "count": 129
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 183
+      "count": 179
     },
     {
       "name": "visa",
@@ -84,7 +84,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2052
+      "count": 2032
     },
     {
       "name": "fidelity",
