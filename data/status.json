@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-19T06:14:09Z",
+  "run_time": "2026-12-20T06:21:46Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 34,
-  "open": 10687,
-  "new_today": 102,
-  "removed_today": 153,
+  "days_with_success": 35,
+  "open": 10674,
+  "new_today": 29,
+  "removed_today": 44,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 219
+      "count": 218
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 215
     },
     {
       "name": "chime",
@@ -49,12 +49,12 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 742
+      "count": 741
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 206
+      "count": 207
     },
     {
       "name": "plaid",
@@ -69,7 +69,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 179
+      "count": 183
     },
     {
       "name": "visa",
@@ -84,12 +84,12 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2032
+      "count": 2033
     },
     {
       "name": "fidelity",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 140
     },
     {
       "name": "statestreet",
