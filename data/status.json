@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-20T06:21:46Z",
+  "run_time": "2026-12-21T07:17:11Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 35,
-  "open": 10674,
-  "new_today": 29,
-  "removed_today": 44,
+  "days_with_success": 36,
+  "open": 10664,
+  "new_today": 6,
+  "removed_today": 18,
   "sources": [
     {
       "name": "affirm",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 215
+      "count": 214
     },
     {
       "name": "chime",
@@ -29,12 +29,12 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 283
+      "count": 278
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "betterment",
@@ -49,7 +49,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 741
+      "count": 738
     },
     {
       "name": "adyen",
@@ -84,7 +84,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2033
+      "count": 2031
     },
     {
       "name": "fidelity",
