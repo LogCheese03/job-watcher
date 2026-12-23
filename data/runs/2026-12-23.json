@@ -1,0 +1,137 @@
+{
+  "run_time": "2026-12-23T07:16:37Z",
+  "results": [
+    {
+      "name": "affirm",
+      "ok": true,
+      "count": 209,
+      "error": ""
+    },
+    {
+      "name": "robinhood",
+      "ok": true,
+      "count": 219,
+      "error": ""
+    },
+    {
+      "name": "chime",
+      "ok": true,
+      "count": 74,
+      "error": ""
+    },
+    {
+      "name": "sofi",
+      "ok": true,
+      "count": 73,
+      "error": ""
+    },
+    {
+      "name": "brex",
+      "ok": true,
+      "count": 279,
+      "error": ""
+    },
+    {
+      "name": "toast",
+      "ok": true,
+      "count": 312,
+      "error": ""
+    },
+    {
+      "name": "betterment",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "coinbase",
+      "ok": true,
+      "count": 220,
+      "error": ""
+    },
+    {
+      "name": "stripe",
+      "ok": true,
+      "count": 727,
+      "error": ""
+    },
+    {
+      "name": "adyen",
+      "ok": true,
+      "count": 199,
+      "error": ""
+    },
+    {
+      "name": "plaid",
+      "ok": true,
+      "count": 127,
+      "error": ""
+    },
+    {
+      "name": "wealthfront",
+      "ok": true,
+      "count": 12,
+      "error": ""
+    },
+    {
+      "name": "ramp",
+      "ok": true,
+      "count": 180,
+      "error": ""
+    },
+    {
+      "name": "visa",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "mastercard",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "capitalone",
+      "ok": true,
+      "count": 1983,
+      "error": ""
+    },
+    {
+      "name": "fidelity",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "statestreet",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "morganstanley",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "ameriprise",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "bankofamerica",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "blackrock",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ]
+}
