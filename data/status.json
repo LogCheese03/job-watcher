@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-31T07:57:51Z",
+  "run_time": "2027-01-01T08:22:13Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 46,
-  "open": 10480,
-  "new_today": 8,
-  "removed_today": 47,
+  "days_with_success": 47,
+  "open": 10455,
+  "new_today": 3,
+  "removed_today": 31,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 195
+      "count": 194
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 199
     },
     {
       "name": "chime",
@@ -34,7 +34,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 289
+      "count": 283
     },
     {
       "name": "betterment",
