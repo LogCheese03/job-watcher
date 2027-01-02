@@ -1,10 +1,10 @@
 {
-  "run_time": "2027-01-01T08:22:13Z",
+  "run_time": "2027-01-02T07:45:26Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 47,
+  "days_with_success": 48,
   "open": 10455,
-  "new_today": 3,
-  "removed_today": 31,
+  "new_today": 0,
+  "removed_today": 3,
   "sources": [
     {
       "name": "affirm",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 199
+      "count": 201
     },
     {
       "name": "chime",
@@ -44,17 +44,17 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 211
+      "count": 210
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 717
+      "count": 716
     },
     {
       "name": "adyen",
       "ok": true,
-      "count": 190
+      "count": 191
     },
     {
       "name": "plaid",
@@ -84,7 +84,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1934
+      "count": 1933
     },
     {
       "name": "fidelity",
